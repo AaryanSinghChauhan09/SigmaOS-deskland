@@ -1,5 +1,5 @@
 [package]
-name = "SigmaOS-deskland"
+name = "sigmaos_deskland"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
@@ -8,6 +8,10 @@ description = "SigmaOS Deskland — Web browser-based desktop environment clone"
 [lib]
 name = "sigmaos_deskland"
 path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-deskland"
+path = "src/main.rs"
 
 [dependencies]
 thiserror = "1"

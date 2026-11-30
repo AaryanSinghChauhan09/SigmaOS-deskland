@@ -58,7 +58,12 @@ impl WindowRect {
         if width == 0 || height == 0 {
             return Err(DesklandError::InvalidDimensions(width, height));
         }
-        Ok(Self { x, y, width, height })
+        Ok(Self {
+            x,
+            y,
+            width,
+            height,
+        })
     }
 }
 
@@ -373,32 +378,140 @@ impl AppLauncher {
     /// Register default suite of web browser clones.
     fn register_defaults(&mut self) {
         // BetterOffice Suite
-        self.register("betteroffice-diagrams", "BetterOffice Diagrams", "Office", "diagrams", "/apps/betteroffice/diagrams");
-        self.register("betteroffice-docs", "BetterOffice Documents", "Office", "document", "/apps/betteroffice/docs");
-        self.register("betteroffice-sheets", "BetterOffice Sheets", "Office", "table", "/apps/betteroffice/sheets");
-        self.register("betteroffice-slides", "BetterOffice Slides", "Office", "presentation", "/apps/betteroffice/slides");
+        self.register(
+            "betteroffice-diagrams",
+            "BetterOffice Diagrams",
+            "Office",
+            "diagrams",
+            "/apps/betteroffice/diagrams",
+        );
+        self.register(
+            "betteroffice-docs",
+            "BetterOffice Documents",
+            "Office",
+            "document",
+            "/apps/betteroffice/docs",
+        );
+        self.register(
+            "betteroffice-sheets",
+            "BetterOffice Sheets",
+            "Office",
+            "table",
+            "/apps/betteroffice/sheets",
+        );
+        self.register(
+            "betteroffice-slides",
+            "BetterOffice Slides",
+            "Office",
+            "presentation",
+            "/apps/betteroffice/slides",
+        );
 
         // GenOffice Suite
-        self.register("genoffice-docs", "GenOffice Docs", "Office", "file-text", "/apps/genoffice/docs");
-        self.register("genoffice-sheets", "GenOffice Sheets", "Office", "grid", "/apps/genoffice/sheets");
-        self.register("genoffice-pdf", "GenOffice PDF", "Office", "file", "/apps/genoffice/pdf");
+        self.register(
+            "genoffice-docs",
+            "GenOffice Docs",
+            "Office",
+            "file-text",
+            "/apps/genoffice/docs",
+        );
+        self.register(
+            "genoffice-sheets",
+            "GenOffice Sheets",
+            "Office",
+            "grid",
+            "/apps/genoffice/sheets",
+        );
+        self.register(
+            "genoffice-pdf",
+            "GenOffice PDF",
+            "Office",
+            "file",
+            "/apps/genoffice/pdf",
+        );
 
         // Craft Creative Suite
-        self.register("craft-3d", "Craft 3D Studio", "Creative", "box", "/apps/craft/3d");
-        self.register("craft-art", "Craft Digital Art", "Creative", "palette", "/apps/craft/art");
-        self.register("craft-cad", "Craft CAD Modeler", "Creative", "cpu", "/apps/craft/cad");
-        self.register("craft-photo", "Craft Photo Editor", "Creative", "image", "/apps/craft/photo");
-        self.register("craft-vector", "Craft Vector Design", "Creative", "pen-tool", "/apps/craft/vector");
+        self.register(
+            "craft-3d",
+            "Craft 3D Studio",
+            "Creative",
+            "box",
+            "/apps/craft/3d",
+        );
+        self.register(
+            "craft-art",
+            "Craft Digital Art",
+            "Creative",
+            "palette",
+            "/apps/craft/art",
+        );
+        self.register(
+            "craft-cad",
+            "Craft CAD Modeler",
+            "Creative",
+            "cpu",
+            "/apps/craft/cad",
+        );
+        self.register(
+            "craft-photo",
+            "Craft Photo Editor",
+            "Creative",
+            "image",
+            "/apps/craft/photo",
+        );
+        self.register(
+            "craft-vector",
+            "Craft Vector Design",
+            "Creative",
+            "pen-tool",
+            "/apps/craft/vector",
+        );
 
         // DOS Emulation Suite
-        self.register("dos-free", "FreeDOS Environment", "Emulation", "terminal", "/apps/dos/free");
-        self.register("dos-ms", "MS-DOS Environment", "Emulation", "terminal", "/apps/dos/ms");
-        self.register("dos-basic", "BASIC Interactive Interpreter", "Emulation", "code", "/apps/dos/basic");
+        self.register(
+            "dos-free",
+            "FreeDOS Environment",
+            "Emulation",
+            "terminal",
+            "/apps/dos/free",
+        );
+        self.register(
+            "dos-ms",
+            "MS-DOS Environment",
+            "Emulation",
+            "terminal",
+            "/apps/dos/ms",
+        );
+        self.register(
+            "dos-basic",
+            "BASIC Interactive Interpreter",
+            "Emulation",
+            "code",
+            "/apps/dos/basic",
+        );
 
         // Data Science & RDBMS
-        self.register("rdbms-duckdb", "DuckDB Analytics Studio", "Data", "database", "/apps/rdbms/duckdb");
-        self.register("rdbms-postgresql", "PostgreSQL Web Console", "Data", "server", "/apps/rdbms/postgresql");
-        self.register("tools-spark", "Apache Spark Cluster UI", "Data", "activity", "/apps/tools/spark");
+        self.register(
+            "rdbms-duckdb",
+            "DuckDB Analytics Studio",
+            "Data",
+            "database",
+            "/apps/rdbms/duckdb",
+        );
+        self.register(
+            "rdbms-postgresql",
+            "PostgreSQL Web Console",
+            "Data",
+            "server",
+            "/apps/rdbms/postgresql",
+        );
+        self.register(
+            "tools-spark",
+            "Apache Spark Cluster UI",
+            "Data",
+            "activity",
+            "/apps/tools/spark",
+        );
     }
 
     /// Register a new application in the catalog.
@@ -434,7 +547,10 @@ impl AppLauncher {
 
     /// Get all applications under a specific category.
     pub fn get_by_category(&self, category: &str) -> Vec<&AppEntry> {
-        self.apps.iter().filter(|app| app.category.eq_ignore_ascii_case(category)).collect()
+        self.apps
+            .iter()
+            .filter(|app| app.category.eq_ignore_ascii_case(category))
+            .collect()
     }
 
     /// Get an application by exact ID.
@@ -482,8 +598,20 @@ impl DesktopSurface {
     }
 
     fn populate_default_icons(&mut self) {
-        self.add_icon("betteroffice-docs", "BetterOffice Docs", "betteroffice-docs", 0, 0);
-        self.add_icon("betteroffice-sheets", "BetterOffice Sheets", "betteroffice-sheets", 0, 1);
+        self.add_icon(
+            "betteroffice-docs",
+            "BetterOffice Docs",
+            "betteroffice-docs",
+            0,
+            0,
+        );
+        self.add_icon(
+            "betteroffice-sheets",
+            "BetterOffice Sheets",
+            "betteroffice-sheets",
+            0,
+            1,
+        );
         self.add_icon("craft-art", "Craft Art", "craft-art", 0, 2);
         self.add_icon("dos-free", "FreeDOS", "dos-free", 0, 3);
         self.add_icon("rdbms-duckdb", "DuckDB Studio", "rdbms-duckdb", 0, 4);

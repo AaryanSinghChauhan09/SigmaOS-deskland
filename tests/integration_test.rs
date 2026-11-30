@@ -16,7 +16,10 @@ fn test_deskland_multi_window_management_aaa() {
 
     // Act - Minimize cad and focus docs
     deskland.wm.minimize_window(id_cad).unwrap();
-    assert_eq!(deskland.wm.get_window(id_cad).unwrap().state, WindowState::Minimized);
+    assert_eq!(
+        deskland.wm.get_window(id_cad).unwrap().state,
+        WindowState::Minimized
+    );
 
     deskland.wm.focus_window(id_docs).unwrap();
     assert_eq!(deskland.wm.active_window().unwrap().id, id_docs);
