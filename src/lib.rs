@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS Deskland — Web browser-based desktop environment clone.
 //!
 //! Provides a complete in-browser window manager, desktop surface, taskbar,
