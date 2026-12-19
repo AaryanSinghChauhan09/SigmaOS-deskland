@@ -1,6 +1,6 @@
 ---
 name: sigmaos-deskland-maintenance
-description: Maintain SigmaOS-deskland (system): SigmaOS Deskland — Web browser-based desktop environment clone
+description: "Maintain SigmaOS-deskland (system): SigmaOS Deskland — Web browser-based desktop environment clone"
 ---
 
 # SigmaOS-deskland Maintenance & Parity Skill
