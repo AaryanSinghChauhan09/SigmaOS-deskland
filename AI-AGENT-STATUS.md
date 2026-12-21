@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-deskland
 - **Description:** SigmaOS Deskland — Web browser-based desktop environment clone
-- **Implementation:** Rust crate — 2 source file(s), ~995 LOC
+- **Implementation:** Rust — 3 source file(s), ~1060 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs(wiki): remove stray .bak migration artifacts (2026-12-20)

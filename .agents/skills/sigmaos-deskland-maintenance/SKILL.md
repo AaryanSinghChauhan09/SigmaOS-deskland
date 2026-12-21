@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-deskland` code, tests, manifests, or 
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 1 |
 | **Provides** | "desktop-environment", "web-desktop", "window-manager" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Implemented
+- **Test Evidence:** Compiles and passes AAA unit and integration tests
+- **Next Milestone:** Production web deployment
+- **CI Workflows:** ci.yml
+- **Git State:** `main` @ ab3a403; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
