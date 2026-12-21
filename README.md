@@ -1,12 +1,45 @@
 # SigmaOS-deskland
 
-SigmaOS deskland component — desktop environment management and session handling.
+Web browser-based desktop environment for SigmaOS — an in-browser window
+manager, desktop surface, taskbar, and application launcher with IPC
+integration for SigmaOS web applications.
 
 ## Features
 
-- Desktop session management
-- Component integration via tools-sigmaos.sh
-- SigmaOS-native configuration
+- Window registry with create / focus / close / minimize / maximize /
+  restore / snap-left / snap-right operations
+- Desktop surface, taskbar, and application launcher (`web/index.html`)
+- IPC bridge for SigmaOS web apps (`#![forbid(unsafe_code)]`,
+  `GPL-3.0-or-later`)
+
+## CLI
+
+```
+sigmaos-deskland create <title> <app_id> <width> <height>
+sigmaos-deskland focus|close|minimize|maximize|restore <window_id>
+sigmaos-deskland snap-left|snap-right <window_id>
+sigmaos-deskland list
+sigmaos-deskland launch <app_id>
+```
+
+## Verification
+
+- `cargo build`
+- `cargo test`
+- `cargo clippy -- -D warnings`
+- `cargo fmt --check`
+
+## Documentation
+
+Wiki documentation is available in the SigmaOS Wiki Staging repository:
+
+- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging#SigmaOS-deskland) - Full Wiki documentation for all SigmaOS components
+
+## Links
+
+- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-deskland)
+- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+- [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
 
 ## See Also
 
