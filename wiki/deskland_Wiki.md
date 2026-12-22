@@ -4,7 +4,7 @@ SigmaOS Deskland — Web browser-based desktop environment clone
 
 ## Component contract
 
-- **Provides:** desktop-environment, web-desktop, window-manager
+- **Provides:** `desktop-environment`, `web-desktop`, `window-manager`
 - **Maturity:** Implemented
 - **Language:** rust
 
