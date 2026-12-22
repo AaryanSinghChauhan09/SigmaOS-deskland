@@ -43,5 +43,5 @@ Wiki documentation is available in the SigmaOS Wiki Staging repository:
 
 ## See Also
 
-- [SigmaOS-session-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-session-manager)
-- [SigmaOS-window-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager)
+- [SigmaOS-session-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-session-manager) — XDG session manager (start/stop/save sessions)
+- [SigmaOS-window-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager) — Wayland-compatible tiling and floating window management
