@@ -4,6 +4,7 @@ tier = 1
 stability = "beta"
 language = "rust"
 description = "SigmaOS Deskland — Web browser-based desktop environment clone"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
