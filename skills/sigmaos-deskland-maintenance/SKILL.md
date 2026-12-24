@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-deskland` code, tests, manifests, or 
 |-------|-------|
 | **Name** | `SigmaOS-deskland` |
 | **Kebab** | `deskland` |
-| **Description** | SigmaOS Deskland — Web browser-based desktop environment clone |
+| **Description** | Deskland — Web browser-based desktop environment clone |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

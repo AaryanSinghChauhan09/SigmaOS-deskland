@@ -1,6 +1,6 @@
 # SigmaOS-deskland Component Wiki
 
-SigmaOS Deskland — Web browser-based desktop environment clone
+Deskland — Web browser-based desktop environment clone
 
 ## Component contract
 

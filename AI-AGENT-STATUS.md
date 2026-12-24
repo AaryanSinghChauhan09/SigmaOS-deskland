@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-deskland
-- **Description:** SigmaOS Deskland — Web browser-based desktop environment clone
+- **Description:** Deskland — Web browser-based desktop environment clone
 - **Implementation:** Rust — 3 source file(s), ~1060 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS Deskland — Web browser-based desktop environment clone
+- **Description:** Deskland — Web browser-based desktop environment clone
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-deskland` · Version `0.1.0` · Kind `web_desktop` · Category `Desktop/UI`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
